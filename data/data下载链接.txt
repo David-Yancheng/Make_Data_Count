@@ -1,0 +1,8 @@
+- 导入的包 下载地址
+https://www.kaggle.com/code/mccocoful/latest-mdc-whls
+
+- qwen2.5 32b-instruct-awq 模型下载地址
+https://www.kaggle.com/models/qwen-lm/qwen2.5/Transformers/32b-instruct-awq/1
+
+- Data Citation Corpus Data File version 4.0
+https://zenodo.org/records/16546069
